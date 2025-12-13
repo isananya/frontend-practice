@@ -1,0 +1,19 @@
+input{
+    width: 300px;
+    margin: 10px;
+    height: 30px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    padding: 5px;
+    padding-left: 10px;
+}
+
+button{
+    margin-left: 100px;
+    margin: 10px;
+    height: 30px;
+    width: 70px;
+    border-radius: 15px;
+    border: none;
+    background-color: mediumseagreen;
+}
